@@ -1,0 +1,60 @@
+/* Uygulamanın genel layout'u */
+.app {
+  display: flex;
+  height: 100vh;
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #f2f2f2;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin: 0;
+  margin-bottom: 15px;
+}
+
+.sidebar button {
+  background: #4a6cf7;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.sidebar button:hover {
+  background: #3a58d9;
+}
+
+/* Sayfa listesi item */
+.page-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.page-item:hover {
+  background: #e6e6e6;
+}
+
+.page-item.active {
+  background: #d0d0d0;
+}
+
+/* Editor Alanı */
+.editor {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
